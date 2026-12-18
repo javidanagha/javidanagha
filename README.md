@@ -14,6 +14,8 @@ You can find me or contact me through these networks:
 ### More about me
 
 - 🎓 BTL1 · eJPT · NSE3
-- 🖥️ Projects: [SOC Automation Lab](https://github.com/javidanagha/SOC-Automation-Lab), [Termiphone](https://github.com/javidanagha/termiphone), [Netwatch](https://github.com/javidanagha/netwatch)
-- 🗡️ Red team background: CVE exploitation, HackTheBox, PortSwigger, Tryhackme, Pivoting
-- 🛡️ Blue team background: Wazuh, Splunk, Sysmon, SOAR playbooks, Active Directory, CCNA, LetsDefend
+- 🖥️ Projects:
+[homeserver](https://github.com/javidanagha/homeserver)
+[SOC Automation Lab](https://github.com/javidanagha/SOC-Automation-Lab)
+[Termiphone](https://github.com/javidanagha/termiphone)
+[Netwatch](https://github.com/javidanagha/netwatch)
