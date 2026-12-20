@@ -15,8 +15,9 @@ You can find me or contact me through these networks:
 
 - 🎓 BTL1 · eJPT · NSE3
 - 🖥️ Projects:
+[CeruOS](https://github.com/javidanagha/ceruos)
 [homeserver](https://github.com/javidanagha/homeserver),
 [SOC Automation Lab](https://github.com/javidanagha/SOC-Automation-Lab),
 [Termiphone](https://github.com/javidanagha/termiphone),
 [Netwatch](https://github.com/javidanagha/netwatch),
-[CeruOS](https://github.com/javidanagha/ceruos)
+
